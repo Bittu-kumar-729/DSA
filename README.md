@@ -27,7 +27,7 @@ My data structures and algorithms practice repository, focused primarily on Java
 You will need a Java Development Kit (JDK) or, for C programs, a C compiler such as GCC.
 
 ```bash
-git clone https://github.com/bittu629929/DSA.git
+git clone https://github.com/Bittu-kumar-729/DSA.git
 cd DSA
 ```
 
