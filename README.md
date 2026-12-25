@@ -58,4 +58,4 @@ On Windows, use `gcc mergeshort.c -o mergesort.exe` and run `mergesort.exe` in y
 
 ## Notes
 
-This is an ongoing learning repository, not a finished algorithm library. Some examples are drafts, contain bugs, or require valid input (for example, a sorted array for binary search). Existing compiled files are legacy artifacts; compile trusted source locally rather than running checked-in binaries. Folder names and existing files are preserved so older links and local clones remain compatible.
+This is an ongoing learning repository, not a finished algorithm library. Some examples are drafts, contain bugs, or require valid input (for example, a sorted array for binary search). Question filenames use two-digit numbering (for example, `Q01.java` through `Q48.java`) so GitHub lists them numerically. The matching Java class names use the same numbering; question text and program logic are unchanged. Existing numbered `.class` files are preserved in [legacy-build-artifacts](legacy-build-artifacts/) rather than mixed with question sources. Compile trusted source locally rather than running checked-in binaries. Other source files and topic folder names remain unchanged.

@@ -3,7 +3,7 @@
 
 
 /*
-public class Q4{
+public class Q04{
     public static void main(String[] args) {
         int[] arr = {4,5,1,20};
         float sum = 0;
@@ -22,7 +22,7 @@ public class Q4{
 
 // take user input:
 import java.util.Scanner;
-public class Q4{
+public class Q04{
     public static void main(String[] args) {
         Scanner sc= new Scanner(System.in);
         System.out.print("enter the length of array : ");

@@ -15,7 +15,7 @@ Output: [2, 1, 5, 4]
 Explanation: The first element 4 moves to last position, the second element 5 moves to second last and so on.
 */
 
-public class Q2{
+public class Q02{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

@@ -1,7 +1,7 @@
 
 import java.util.*;
 
-public class Q1_largestElement{
+public class Q01_largestElement{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

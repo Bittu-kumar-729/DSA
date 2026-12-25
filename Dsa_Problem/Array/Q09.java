@@ -2,7 +2,7 @@
 // Q9. Write a Java program to insert an element (specific position) into an array.
 
 import java.util.Scanner;
-public class Q9{
+public class Q09{
     public static void main(String[] args) {
         Scanner sc= new Scanner(System.in);  
     

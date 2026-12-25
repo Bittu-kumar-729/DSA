@@ -2,7 +2,7 @@
 // Q1. Write a Java program to sort a numeric array and a string array.
 import java.util.Arrays;
 
-public class Q1 {
+public class Q01 {
     public static void main(String[] args) {
 
         // Numeric array

@@ -5,7 +5,7 @@
 // take given input
 
 /*
-public class Q2{
+public class Q02{
     public static void main(String[] args) {
         int[] arr={23,12,45,56,14};
         int sum=0;
@@ -25,7 +25,7 @@ public class Q2{
 // take user input:
 
 import java.util.Scanner;
-public class Q2{
+public class Q02{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

@@ -12,7 +12,7 @@ Output: [14, 20, 30, 31, 38]
 */
 
 
-public class Q1{
+public class Q01{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

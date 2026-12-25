@@ -3,7 +3,7 @@
 
 
 import java.util.Scanner;
-public class Q1{
+public class Q01{
     public static void main(String[] arg){
         System.out.print("enter number of student");
         Scanner sc= new Scanner(System.in);

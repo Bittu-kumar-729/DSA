@@ -1,7 +1,7 @@
 
 // Q6. Write a Java program to find the index of an array element.
 /*
-public class Q6{
+public class Q06{
     public static void main(String[] args){
         int[] arr ={34,56,16,31};
         int element =16;
@@ -28,7 +28,7 @@ public class Q6{
 // take user input of array :
 
 import java.util.Scanner;
-public class Q6{
+public class Q06{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         boolean found = false;

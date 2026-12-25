@@ -1,7 +1,7 @@
 
 import java.util.Scanner;
 
-public class Q5_LeftRotateArray_By_1{
+public class Q05_LeftRotateArray_By_1{
 
     public static void  rotate(int[] arr){
 

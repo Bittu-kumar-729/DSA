@@ -18,7 +18,7 @@ Explanation: No element has two occurrence, so maximum distance = 0.
 
 
 import java.util.*;
-public class Q4{
+public class Q04{
     
     public static int maxDistance(int[] arr) {
         HashMap<Integer, Integer> map = new HashMap<>();

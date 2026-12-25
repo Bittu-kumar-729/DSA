@@ -18,7 +18,7 @@ Output: false
 
 
 import java.util.*;
-public class Q1{
+public class Q01{
 
     public static boolean  subset(int arr1[] , int arr2[]){
         HashSet<Integer> set1 = new HashSet<>();

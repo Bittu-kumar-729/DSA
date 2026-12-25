@@ -16,7 +16,7 @@ Explanation: The minimum element is 3, and the maximum element is 35.
 */
 /*
 import java.util.Scanner;
-public class Q1{
+public class Q01{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -56,7 +56,7 @@ public class Q1{
 
 import java.util.Scanner;
 
-public class Q1 {
+public class Q01 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

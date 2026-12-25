@@ -4,7 +4,7 @@
 
 // Q1. Finding the nth node from the last of linked list:
 /*
-public class q1{
+public class Q01{
     public static class Node{
         int data;
         Node next;
@@ -62,7 +62,7 @@ public class q1{
 // take input from user:
 /*
 import java.util.Scanner;
-public class q1{
+public class Q01{
     public static class Node{
         int data;
         Node next;
@@ -142,7 +142,7 @@ public class q1{
 
 import java.util.Scanner;
 
-public class q1 {
+public class Q01 {
     public static class Node {
         int data;
         Node next;

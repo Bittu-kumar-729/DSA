@@ -1,6 +1,6 @@
 
 import java.util.*;
-public class Q3_CheckArraySort{
+public class Q03_CheckArraySort{
 
     public static boolean  Check(int arr[]){
         for(int i=0;i<arr.length-1;i++){

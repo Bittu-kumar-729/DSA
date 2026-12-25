@@ -1,6 +1,6 @@
 
 import java.util.*;
-public class Q6_LeftRotateArray_By_k{
+public class Q06_LeftRotateArray_By_k{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -18,7 +18,7 @@ public class Q6_LeftRotateArray_By_k{
 
 import java.util.Scanner;
 
-public class Q6_LeftRotateArray_By_k{
+public class Q06_LeftRotateArray_By_k{
 
     public static void rotate(int k, int[] arr){
         

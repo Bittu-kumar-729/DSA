@@ -3,7 +3,7 @@
 // Q8.Write a Java program to copy an array by iterating the array
 
 import java.util.Scanner;
-public class Q8{
+public class Q08{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
          System.out.print("enter the length of array : ");

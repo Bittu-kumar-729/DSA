@@ -1,7 +1,7 @@
 
 // Q5. Write a Java program to test if an array contains a specific value.
 
-public class Q5{
+public class Q05{
     public static void main(String[] args) {
         int[] arr = {3,4,12,61,66};
         int target = 12;

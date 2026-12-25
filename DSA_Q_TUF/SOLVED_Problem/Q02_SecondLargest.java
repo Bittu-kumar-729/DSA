@@ -1,6 +1,6 @@
 
 import java.util.*;
-public class Q2_SecondLargest{
+public class Q02_SecondLargest{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

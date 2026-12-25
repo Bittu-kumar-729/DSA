@@ -4,7 +4,7 @@
 
 import java.util.*;
 
-public class Q4_RemoveDuplicate {
+public class Q04_RemoveDuplicate {
 
     public static void main(String[] args) {
 
@@ -53,7 +53,7 @@ space complexity :O(1)
 /*   -----------------------not optimal approach (T.C= NlogN) --------------------
 
 import java.util.*;
-public class Q4_RemoveDuplicate{
+public class Q04_RemoveDuplicate{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

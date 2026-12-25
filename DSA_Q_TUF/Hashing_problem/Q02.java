@@ -17,7 +17,7 @@ Explanation: There is no common element in both the arrays.
 
 
 import java.util.*;
-public class Q2{
+public class Q02{
     public static boolean  disjoint(int a[] , int b[]){
         HashSet<Integer> set = new HashSet<>();
 

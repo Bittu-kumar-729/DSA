@@ -2,7 +2,7 @@
 // Q7. Write a Java program to remove a specific element from an array.
 
 import java.util.Scanner;
-public class Q7{
+public class Q07{
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

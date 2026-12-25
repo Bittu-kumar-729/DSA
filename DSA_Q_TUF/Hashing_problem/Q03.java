@@ -18,7 +18,7 @@ Output: ["1", "2", "Fizz", "4", "Buzz", "Fizz", "7", "8", "Fizz", "Buzz", "11", 
 */
 import java.util.*;
 
-public class Q3 {
+public class Q03 {
 
     public static ArrayList<String> fizzBuzz(int n) {
 
